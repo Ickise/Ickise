@@ -48,11 +48,11 @@ $\color{mediumpurple}{\textsf{Vision Owner / Lead Programmer / Generalist Progra
   <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" width="48" alt="Unity"></a>
   <a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" width="48" alt="Unreal Engine"></a>
   <a href="https://www.jetbrains.com/rider/"><img src="https://skillicons.dev/icons?i=rider" width="48" alt="Rider"></a>
-  <a href="https://www.perforce.com/"><img src="perforce.png" width="48" alt="Perforce"></a>
+  <a href="https://www.perforce.com/"><img src="PerforceIcon.png" width="48" alt="Perforce"></a>
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"></a>
   <a href="https://visualstudio.microsoft.com/"><img src="https://skillicons.dev/icons?i=visualstudio" width="48" alt="Visual Studio"></a>
-  <a href="https://www.adobe.com/creativecloud.html"><img src="adobe-cc.png" width="48" alt="Adobe Creative Cloud"></a>
-  <a href="https://workspace.google.com/"><img src="google-workspace.png" width="48" alt="Google Workspace"></a>
+  <a href="https://www.adobe.com/creativecloud.html"><img src="adobecslogo.png" width="48" alt="Adobe Creative Cloud"></a>
+  <a href="https://workspace.google.com/"><img src="GoogleWorkspaceIcon.png" width="48" alt="Google Workspace"></a>
 </p>
  
 C# (Unity), C++ and Blueprints (Unreal Engine 5), game systems and architecture, tools and editor programming, AI and UI programming, debugging and optimisation, prototyping, local multiplayer.
