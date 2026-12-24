@@ -1,7 +1,4 @@
-# Enzo Dufour
-
-**Gameplay Programmer** | 5th year in Game Programming at Rubika (Valenciennes, France)<br>
-Available from **June 2027** for an internship, a fixed-term or a permanent contract.
+<img src="Visuals/Header.svg" width="100%" alt="Enzo Dufour, Gameplay Programmer, available from June 2027">
 
 [LinkedIn](https://www.linkedin.com/in/enzo-dufour-0a8212262/) | [itch.io](https://ickise.itch.io/)
 
