@@ -1,12 +1,12 @@
 <svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
 
   <style>
-    .label { font-family: "Courier New", Courier, monospace; font-size: 14px; letter-spacing: 3px; fill: #6b5436; }
-    .name  { font-family: Georgia, "Times New Roman", serif; font-size: 68px; fill: #2a2016; }
-    .role  { font-family: Georgia, "Times New Roman", serif; font-size: 24px; letter-spacing: 6px; fill: #2a2016; }
-    .latin { font-family: Georgia, "Times New Roman", serif; font-size: 18px; font-style: italic; fill: #6b5436; }
-    .key   { font-family: "Courier New", Courier, monospace; font-size: 15px; font-weight: bold; fill: #6b5436; }
-    .value { font-family: "Courier New", Courier, monospace; font-size: 15px; fill: #2a2016; }
+    .label { font-family: "Courier New", Courier, monospace; font-size: 18px; letter-spacing: 3px; fill: #6b5436; }
+    .name  { font-family: Georgia, "Times New Roman", serif; font-size: 72px; fill: #2a2016; }
+    .role  { font-family: Georgia, "Times New Roman", serif; font-size: 28px; letter-spacing: 6px; fill: #2a2016; }
+    .latin { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-style: italic; fill: #6b5436; }
+    .key   { font-family: "Courier New", Courier, monospace; font-size: 18px; font-weight: bold; fill: #6b5436; }
+    .value { font-family: "Courier New", Courier, monospace; font-size: 21px; fill: #2a2016; }
 
     .rule {
       stroke-dasharray: 420;
@@ -27,26 +27,26 @@
   <rect x="24" y="24" width="1152" height="272" fill="none" stroke="#2a2016" stroke-width="0.75"/>
 
   <!-- Name -->
-  <text class="label" x="70" y="78">PLATE I, ENTOMOLOGIA LUDICA</text>
-  <text class="name" x="66" y="160">Enzo Dufour</text>
-  <line class="rule" x1="70" y1="184" x2="490" y2="184" stroke="#2a2016" stroke-width="1.5"/>
-  <text class="role" x="70" y="224">GAMEPLAY PROGRAMMER</text>
-  <text class="latin" x="70" y="260">Programmator ludicus (Dufour, 2027)</text>
+  <text class="label" x="64" y="80">PLATE I, ENTOMOLOGIA LUDICA</text>
+  <text class="name" x="60" y="164">Enzo Dufour</text>
+  <line class="rule" x1="64" y1="188" x2="484" y2="188" stroke="#2a2016" stroke-width="1.5"/>
+  <text class="role" x="64" y="232">GAMEPLAY PROGRAMMER</text>
+  <text class="latin" x="64" y="270">Programmator ludicus (Dufour, 2027)</text>
 
   <!-- Separator -->
-  <line x1="680" y1="64" x2="680" y2="256" stroke="#6b5436" stroke-width="1"/>
+  <line x1="620" y1="60" x2="620" y2="260" stroke="#6b5436" stroke-width="1"/>
 
   <!-- Field data -->
-  <text class="key" x="720" y="108">ENGINES</text>
-  <text class="value" x="720" y="132">Unity (C#), Unreal Engine 5 (C++)</text>
+  <text class="key" x="656" y="96">ENGINES</text>
+  <text class="value" x="656" y="124">Unity (C#), Unreal Engine 5 (C++)</text>
 
-  <text class="key" x="720" y="172">SCHOOL</text>
-  <text class="value" x="720" y="196">Rubika, 5th year in Game Programming</text>
+  <text class="key" x="656" y="170">SCHOOL</text>
+  <text class="value" x="656" y="198">Rubika, 5th year in Game Programming</text>
 
-  <text class="key" x="720" y="236">STATUS</text>
-  <circle cx="726" cy="255" r="4" fill="#5f7f3f">
+  <text class="key" x="656" y="244">STATUS</text>
+  <circle cx="663" cy="265" r="5" fill="#5f7f3f">
     <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
   </circle>
-  <text class="value" x="740" y="260">Available from June 2027</text>
+  <text class="value" x="678" y="272">Available from June 2027</text>
 
 </svg>
