@@ -1,0 +1,52 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    .label { font-family: "Courier New", Courier, monospace; font-size: 14px; letter-spacing: 3px; fill: #6b5436; }
+    .name  { font-family: Georgia, "Times New Roman", serif; font-size: 68px; fill: #2a2016; }
+    .role  { font-family: Georgia, "Times New Roman", serif; font-size: 24px; letter-spacing: 6px; fill: #2a2016; }
+    .latin { font-family: Georgia, "Times New Roman", serif; font-size: 18px; font-style: italic; fill: #6b5436; }
+    .key   { font-family: "Courier New", Courier, monospace; font-size: 15px; font-weight: bold; fill: #6b5436; }
+    .value { font-family: "Courier New", Courier, monospace; font-size: 15px; fill: #2a2016; }
+
+    .rule {
+      stroke-dasharray: 420;
+      stroke-dashoffset: 420;
+      animation: draw 2s ease-out forwards;
+    }
+
+    @keyframes draw {
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Paper -->
+  <rect width="1200" height="320" rx="12" fill="#efe6d2"/>
+
+  <!-- Frame -->
+  <rect x="16" y="16" width="1168" height="288" fill="none" stroke="#2a2016" stroke-width="2"/>
+  <rect x="24" y="24" width="1152" height="272" fill="none" stroke="#2a2016" stroke-width="0.75"/>
+
+  <!-- Name -->
+  <text class="label" x="70" y="78">PLATE I, ENTOMOLOGIA LUDICA</text>
+  <text class="name" x="66" y="160">Enzo Dufour</text>
+  <line class="rule" x1="70" y1="184" x2="490" y2="184" stroke="#2a2016" stroke-width="1.5"/>
+  <text class="role" x="70" y="224">GAMEPLAY PROGRAMMER</text>
+  <text class="latin" x="70" y="260">Programmator ludicus (Dufour, 2027)</text>
+
+  <!-- Separator -->
+  <line x1="680" y1="64" x2="680" y2="256" stroke="#6b5436" stroke-width="1"/>
+
+  <!-- Field data -->
+  <text class="key" x="720" y="108">ENGINES</text>
+  <text class="value" x="720" y="132">Unity (C#), Unreal Engine 5 (C++)</text>
+
+  <text class="key" x="720" y="172">SCHOOL</text>
+  <text class="value" x="720" y="196">Rubika, 5th year in Game Programming</text>
+
+  <text class="key" x="720" y="236">STATUS</text>
+  <circle cx="726" cy="255" r="4" fill="#5f7f3f">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text class="value" x="740" y="260">Available from June 2027</text>
+
+</svg>
