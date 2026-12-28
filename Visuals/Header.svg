@@ -4,7 +4,7 @@
     .label { font-family: "Courier New", Courier, monospace; font-size: 18px; letter-spacing: 3px; fill: #6b5436; }
     .name  { font-family: Georgia, "Times New Roman", serif; font-size: 72px; fill: #2a2016; }
     .role  { font-family: Georgia, "Times New Roman", serif; font-size: 28px; letter-spacing: 6px; fill: #2a2016; }
-    .latin { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-style: italic; fill: #6b5436; }
+    .tagline { font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-style: italic; fill: #6b5436; }
     .key   { font-family: "Courier New", Courier, monospace; font-size: 18px; font-weight: bold; fill: #6b5436; }
     .value { font-family: "Courier New", Courier, monospace; font-size: 21px; fill: #2a2016; }
 
@@ -27,16 +27,16 @@
   <rect x="24" y="24" width="1152" height="272" fill="none" stroke="#2a2016" stroke-width="0.75"/>
 
   <!-- Name -->
-  <text class="label" x="64" y="80">PLATE I, ENTOMOLOGIA LUDICA</text>
+  <text class="label" x="64" y="80">DEVELOPER'S NOTEBOOK</text>
   <text class="name" x="60" y="164">Enzo Dufour</text>
   <line class="rule" x1="64" y1="188" x2="484" y2="188" stroke="#2a2016" stroke-width="1.5"/>
   <text class="role" x="64" y="232">GAMEPLAY PROGRAMMER</text>
-  <text class="latin" x="64" y="270">Programmator ludicus (Dufour, 2027)</text>
+  <text class="tagline" x="64" y="270">Game mechanics, gameplay systems and tools</text>
 
   <!-- Separator -->
   <line x1="620" y1="60" x2="620" y2="260" stroke="#6b5436" stroke-width="1"/>
 
-  <!-- Field data -->
+  <!-- Details -->
   <text class="key" x="656" y="96">ENGINES</text>
   <text class="value" x="656" y="124">Unity (C#), Unreal Engine 5 (C++)</text>
 
