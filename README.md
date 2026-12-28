@@ -1,82 +1,91 @@
-<img src="Visuals/Header.svg" width="100%" alt="Enzo Dufour, Gameplay Programmer, available from June 2027">
+<p><img src="Visuals/Header.svg" width="100%" alt="Enzo Dufour, Gameplay Programmer, available from June 2027"></p>
 
-[LinkedIn](https://www.linkedin.com/in/enzo-dufour-0a8212262/) | [itch.io](https://ickise.itch.io/)
+**Looking for a gameplay programming internship or junior position from June 2027.**
 
-## DESCRIPTION
+[enzo.dufour05@gmail.com](mailto:enzo.dufour05@gmail.com) | [LinkedIn](https://www.linkedin.com/in/enzo-dufour-0a8212262/) | [itch.io](https://ickise.itch.io/)
 
-I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). Used to technical lead roles and team coordination, I love understanding systems in depth, prototyping, debugging and polishing every detail. My favourite part of the job: turning game designers' intentions into solid systems that the whole team enjoys using and creating fun, crazy features.
+## ABOUT ME
 
-## COLLECTED SPECIMENS
+I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part of the job is turning game designers' intentions into solid systems that the whole team enjoys using and creating fun, crazy features along the way.
+
+## PROJECTS
 
 ### GoKaboom!
 
-<img align="right" width="240" src="Visuals/GoKaboom!.png" alt="GoKaboom!">
+<p align="center"><a href="https://store.steampowered.com/app/4916100/GoKaboom/"><img src="Visuals/GoKaboom!.png" width="480" alt="GoKaboom!"></a></p>
 
 *Lead Programmer / Generalist Programmer*<br>
-Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.steampowered.com/app/4916100/GoKaboom/)
+Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.steampowered.com/app/4916100/GoKaboom/) | [source code](https://github.com/Asemerald/mortier-fu)
 
-- **Tooling & architecture:** project architecture, balancing tool for game designers, editor and debug tools, refactoring and optimisation (addressables, additive scenes, shader and material preloading).
-- **Programming:** player controller, local multiplayer, lobby, game loop, ghost system, race (modes, system), augments (loot, pickup, animations), destructibles, customization, UI & game feel.
-
-<br clear="right">
+- **Race modes:** built a modular system where each mode is a data asset paired with its own runtime logic. It runs four modes and designers can choose the mode and tune its rules for each race map.
+- **Ghost system:** eliminated players come back as ghosts and can place props in the arena with a live preview that shows whether the placement is valid.
+- **Game loop:** refactored the main game mode into dedicated controllers for spawning, rounds, races and scoring. Loaded each new map asynchronously behind the screen transitions.
+- **Balancing tool:** added a tab to the team's Unity debug window that shows every player's stats in real time and compares them side by side.
+- **Also worked on:** player controller (state machine), local multiplayer, full playable lobby, customization, augment selection, UI, game feel and optimisation.
 
 ### Partners in QUACK!
 
-<img align="right" width="240" src="Visuals/PartnersInQUACK.png" alt="Partners in QUACK!">
+<p align="center"><img src="Visuals/PartnersInQUACK.png" width="480" alt="Partners in QUACK!"></p>
 
-*Co-Vision Owner / Generalist Programmer*<br>
+*Co-Vision Owner / Generalist Programmer / Co-Producer*<br>
 Unreal Engine 5 (C++ / Blueprints) | team of 8 | 2026-2027 | in development
 
-- **Programming (C++ / Blueprints):** device pairing, local multiplayer, character selection, player controller, UI, audio, tooling, interaction system, Level Design ingredients and the eggs.
-- **Co-Vision Owner:** defined and maintained the game's vision, pillars and identity, kept the cooperative gameplay, the experience and the creative choices consistent.
-- **Co-Producer:** co-managed production, planning, prioritisation, documentation and team coordination.
-
-<br clear="right">
+- **Local co-op:** programming device pairing, character selection and the player controller.
+- **Gameplay:** programming the interaction system, eggs mechanics and narrator.
+- **Also working on:** UI, audio and tools for the team.
+- **Vision and production:** co-owner of the game's vision and pillars, co-managing planning, priorities and documentation.
 
 ### CowBoo
 
-<img align="right" width="240" src="Visuals/CowBoo.png" alt="CowBoo">
+<p align="center"><a href="https://dirtscientist.itch.io/cowboo"><img src="Visuals/CowBoo.png" width="480" alt="CowBoo"></a></p>
 
 *Generalist Programmer*<br>
-Unity (C#) | team of 6 | 2025 | [play on itch.io](https://dirtscientist.itch.io/cowboo)
+Unity (C#) | team of 6 | 2025 | [play on itch.io](https://dirtscientist.itch.io/cowboo) | [source code](https://github.com/Ickise/CowBoo)
 
-- **Programming:** input, player controller, game loop, weapons, upgrades, AI state machine, UI and data management.
-- **Production:** developed with an international team during the Franco-Belgian Game Jam 2025, 1st prize Best Game.
+**1st prize, Best Game, at the Franco-Belgian Game Jam 2025**, with an international team. I wrote most of the game's code.
 
-<br clear="right">
+- **AI:** programmed two state machines with NavMesh navigation, one for the cows (peaceful, afraid, farting) and one for the gas clouds they leave behind (following, fleeing, evil, caught).
+- **Tools and resources:** programmed the vacuum and the air horn, both powered by a shared battery that can be overcharged.
+- **Also worked on:** input, player controller, game loop, upgrades and UI.
 
 ### Raven Song
 
-<img align="right" width="240" src="Visuals/RavenSong.png" alt="Raven Song">
+<p align="center"><a href="https://minakorii.itch.io/raven-song"><img src="Visuals/RavenSong.png" width="480" alt="Raven Song"></a></p>
 
 *Vision Owner / Lead Programmer / Generalist Programmer*<br>
-Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.io/raven-song)
+Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.io/raven-song) | [source code](https://github.com/Ickise/RavenSong)
 
-- **Programming:** player controller, camera and input, enemy AI, weapons and projectiles, interactions, UI, data management and gameplay systems.
-- **Architecture & technical lead:** technical architecture, debugging, systems integration and programming coordination.
-- **Vision & production:** project direction, production planning and team coordination.
+- **One-bullet weapon:** programmed the shooting and the collisions of a single bullet and most of the recall that brings it back to the player.
+- **Camera and input:** programmed a camera target that adapts to walking, stopping, aiming and worked on the input system.
+- **Interactive world:** programmed levers, doors, falling chandeliers and other props that react to the bullet.
+- **Lead and vision:** coordinated the programming team, the technical architecture and the project direction.
 
-<br clear="right">
+## OTHER PROJECTS
 
-## FIELD EQUIPMENT
+- **[Online hide and seek](https://github.com/Ickise/RBKMultiplayer):** Unity, Netcode for GameObjects and Relay. The server runs the timer, the roles, the spawns and hiders copy the look of the props around them.
+- **[Obstacle race](https://github.com/Ickise/Rendu_CPP_BP_Unreal):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a timed race with medals.
+- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI which scores the three lanes before choosing where to send its units.
+- **[Billiards](https://github.com/Ickise/2DBilliardsWithoutUnityPhysics):** Unity. Collisions, restitution and friction computed without Unity's physics.
+
+## SKILLS
 
 <p>
-  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" width="48" alt="C#"></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="48" alt="C++"></a>
-  <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" width="48" alt="Unity"></a>
-  <a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" width="48" alt="Unreal Engine"></a>
-  <a href="https://www.jetbrains.com/rider/"><img src="https://skillicons.dev/icons?i=rider" width="48" alt="Rider"></a>
-  <a href="https://www.perforce.com/"><img src="PerforceIcon.png" width="48" alt="Perforce"></a>
-  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"></a>
-  <a href="https://visualstudio.microsoft.com/"><img src="https://skillicons.dev/icons?i=visualstudio" width="48" alt="Visual Studio"></a>
-  <a href="https://www.adobe.com/creativecloud.html"><img src="adobecslogo.png" width="48" alt="Adobe Creative Cloud"></a>
-  <a href="https://workspace.google.com/"><img src="GoogleWorkspaceIcon.png" width="48" alt="Google Workspace"></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/"><img src="https://skillicons.dev/icons?i=cs" height="48" alt="C#"></a>
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
+  <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" height="48" alt="Unity"></a>
+  <a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" height="48" alt="Unreal Engine"></a>
+  <a href="https://www.jetbrains.com/rider/"><img src="https://skillicons.dev/icons?i=rider" height="48" alt="Rider"></a>
+  <a href="https://visualstudio.microsoft.com/"><img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio"></a>
+  <a href="https://www.perforce.com/"><img src="PerforceIcon.png" height="48" alt="Perforce"></a>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"></a>
 </p>
 
-C# (Unity), C++ and Blueprints (Unreal Engine 5), game systems and architecture, tools and editor programming, AI and UI programming, debugging and optimisation, prototyping, local multiplayer.
+- **Gameplay:** systems, mechanics, game loops, player controllers, local and online multiplayer, AI and UI.
+- **Tools:** Unity editor tools, debug and balancing tools.
+- **Engineering:** game architecture, refactoring, debugging and optimisation.
 
-## ORIGINS
+## EDUCATION
 
-Rubika | 5th year in Game Programming & Management | since 2024<br>
-E-Artsup | Bachelor in Game Design & Creative Coding | 2021-2024<br>
-Université de Lille | DEUG in Psychology | 2019-2021
+- **Rubika** | 5th year in Game Programming & Management | since 2024
+- **E-Artsup** | Bachelor in Game Design & Creative Coding | 2021-2024
+- **Université de Lille** | two years of Psychology (DEUG) | 2019-2021
