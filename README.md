@@ -79,7 +79,7 @@ Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.i
 
 - **[Online hide and seek](https://github.com/Ickise/HideAndSeekOnline):** Unity, Netcode for GameObjects and Relay. The server runs the timer, the roles and the spawns. Hiders copy the look of the props around them.
 - **[Obstacle race](https://github.com/Ickise/ObstacleRaceUE5):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a race timer with medal times.
-- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI which scores the three lanes before choosing where to send its units and the assets that let designers create new opponents without touching the code.
+- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI which scores the three lanes before choosing where to send its units. I also made the assets that let designers create new opponents without touching the code.
 - **[Billiards](https://github.com/Ickise/Billiards2DCustomPhysics):** Unity. Collisions, restitution and friction computed without Unity's physics.
 - **[Slingshot game](https://github.com/Ickise/SlingshotPhysicsCpp):** C++ and SDL2. Slingshot with trajectory preview, destructible targets and score, built on a physics engine provided in class.
 - **[Chill Fishing](https://github.com/Ickise/FishingGame):** Unity, solo, made in three days. Steer the hook, bring the fish up, then slice them in the air.
