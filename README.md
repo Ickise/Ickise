@@ -6,7 +6,7 @@
 
 ## ABOUT ME
 
-I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part of the job is turning game designers' intentions into solid systems that the whole team enjoys using and creating fun, crazy features along the way.
+I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part of the job is creating fun, crazy features and turning game designers' intentions into solid systems that the whole team enjoys using.
 
 ## PROJECTS
 
@@ -15,7 +15,7 @@ I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part
 <p align="center"><a href="https://store.steampowered.com/app/4916100/GoKaboom/"><img src="Visuals/GoKaboom!.png" width="480" alt="GoKaboom!"></a></p>
 
 *Lead Programmer / Generalist Programmer*<br>
-Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.steampowered.com/app/4916100/GoKaboom/) | [source code](https://github.com/Asemerald/mortier-fu)
+Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.steampowered.com/app/4916100/GoKaboom/) | [source code](https://github.com/Asemerald/Go-Kaboom)
 
 - **Race modes:** built a modular system where each mode is a data asset paired with its own runtime logic. It runs four modes and designers can choose the mode and tune its rules for each race map.
 - **Ghost system:** eliminated players come back as ghosts and can place props in the arena with a live preview that shows whether the placement is valid.
@@ -31,7 +31,7 @@ Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.s
 Unreal Engine 5 (C++ / Blueprints) | team of 8 | 2026-2027 | in development
 
 - **Local co-op:** programming device pairing, character selection and the player controller.
-- **Gameplay:** programming the interaction system, eggs mechanics and narrator.
+- **Gameplay:** programming the interaction system, the egg mechanics and the narrator.
 - **Also working on:** UI, audio and tools for the team.
 - **Vision and production:** co-owner of the game's vision and pillars, co-managing planning, priorities and documentation.
 
@@ -52,20 +52,23 @@ Unity (C#) | team of 6 | 2025 | [play on itch.io](https://dirtscientist.itch.io/
 
 <p align="center"><a href="https://minakorii.itch.io/raven-song"><img src="Visuals/RavenSong.png" width="480" alt="Raven Song"></a></p>
 
-*Vision Owner / Lead Programmer / Generalist Programmer*<br>
+*Creative Director / Lead Programmer / Generalist Programmer*<br>
 Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.io/raven-song) | [source code](https://github.com/Ickise/RavenSong)
 
 - **One-bullet weapon:** programmed the shooting and the collisions of a single bullet and most of the recall that brings it back to the player.
-- **Camera and input:** programmed a camera target that adapts to walking, stopping, aiming and worked on the input system.
+- **Camera and input:** programmed a camera target that adapts to different state (walking, stopping, aiming) and worked on the input system.
 - **Interactive world:** programmed levers, doors, falling chandeliers and other props that react to the bullet.
-- **Lead and vision:** coordinated the programming team, the technical architecture and the project direction.
+- **Creative direction:** coordinated the team, the technical architecture and the project direction.
 
 ## OTHER PROJECTS
 
-- **[Online hide and seek](https://github.com/Ickise/RBKMultiplayer):** Unity, Netcode for GameObjects and Relay. The server runs the timer, the roles, the spawns and hiders copy the look of the props around them.
-- **[Obstacle race](https://github.com/Ickise/Rendu_CPP_BP_Unreal):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a timed race with medals.
-- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI which scores the three lanes before choosing where to send its units.
-- **[Billiards](https://github.com/Ickise/2DBilliardsWithoutUnityPhysics):** Unity. Collisions, restitution and friction computed without Unity's physics.
+- **[Online hide and seek](https://github.com/Ickise/HideAndSeekOnline):** Unity, Netcode for GameObjects and Relay. The server runs the timer, the roles and the spawns. Hiders copy the look of the props around them.
+- **[Obstacle race](https://github.com/Ickise/ObstacleRaceUE5):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a timed race with medals.
+- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI, which scores the three lanes before choosing where to send its units.
+- **[Billiards](https://github.com/Ickise/Billiards2DCustomPhysics):** Unity. Collisions, restitution and friction computed without Unity's physics.
+- **[Slingshot game](https://github.com/Ickise/SlingshotPhysicsCpp):** C++ and SDL2. Slingshot with trajectory preview, destructible targets and score, built on a physics engine provided in class.
+- **[Chill Fishing](https://github.com/Ickise/FishingGame):** Unity, solo, made in four days. Steer the hook, bring the fish up, then slice them in the air.
+- **[Accessibility options](https://github.com/Ickise/UnityAccessibilityOptions):** Unity. Subtitles, key rebinding, separate volumes and outlines, all in one settings menu.
 
 ## SKILLS
 
@@ -86,6 +89,6 @@ Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.i
 
 ## EDUCATION
 
-- **Rubika** | 5th year in Game Programming & Management | since 2024
+- **Rubika** | 5th and final year in Game Programming & Management (master's level) | since 2024
 - **E-Artsup** | Bachelor in Game Design & Creative Coding | 2021-2024
 - **Université de Lille** | two years of Psychology (DEUG) | 2019-2021
