@@ -17,11 +17,24 @@ I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part
 *Lead Programmer / Generalist Programmer*<br>
 Unity (C#) | team of 10 to 17 | 2025-2026 | [available on Steam](https://store.steampowered.com/app/4916100/GoKaboom/) | [source code](https://github.com/Asemerald/Go-Kaboom)
 
-- **Race modes:** built a modular system where each mode is a data asset paired with its own runtime logic. It runs four modes and designers can choose the mode and tune its rules for each race map.
-- **Ghost system:** eliminated players come back as ghosts and can place props in the arena with a live preview that shows whether the placement is valid.
-- **Game loop:** refactored the main game mode into dedicated controllers for spawning, rounds, races and scoring. Loaded each new map asynchronously behind the screen transitions.
-- **Balancing tool:** added a tab to the team's Unity debug window that shows every player's stats in real time and compares them side by side.
-- **Also worked on:** player controller (state machine), local multiplayer, full playable lobby, customization, augment selection, UI, game feel and optimisation.
+Chaotic couch party game for up to four players: upgrade your mortar, combine your upgrades and blow up your friends.
+
+- **Race modes:** players race for upgrades between two fights. Built a modular system where each of the four modes is a [data asset](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/Race/SO_RaceModeDefinition.cs) paired with its own [runtime class](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/Race/RaceModeRuntimeBase.cs), so designers choose and tune the mode of each map. In [Pinhata](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/Race/PinhataRaceModeRuntime.cs), the previous winner has swallowed the upgrades and has to be pushed to drop them.
+- **Ghost system:** eliminated players [come back](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameSystems/Ghost/GhostSystem.cs) as ghosts that keep their face, hat and colour. They [place props](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/GhostPawn/Components/GhostPropPlacementComponent.cs) in the arena, with a live preview that shows whether the spot is free. A [gizmo](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/DebugUtils/GhostPlaceablePropGizmo.cs) shows the checked area in the editor.
+- **Mortar shell:** programmed the [flight of the shell](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Components/Mortar/Bombshell.cs), on a base written by Antoine Vollet. The trajectory comes from the wanted height, the shell moves in small steps to catch every collision and the next impact is predicted to draw its mark on the ground.
+- **Upgrades:** programmed the [race for the upgrades](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameSystems/AugmentSelection/AugmentSelectionSystem.cs), the [animated reveal](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameSystems/AugmentSelection/AugmentShowcaser.cs) of their cards, ten of the upgrades and three base classes for new ones, such as [upgrades that start below a health threshold](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Augments/Implementations/AugmentHealthThresholdBase.cs).
+- **Tools for designers:**
+  - A [balancing tab](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Editor/DebugTools/BalancingStatsTab.cs) shows 30 live stats for each player with their active modifiers and compares the players side by side.
+  - An [upgrade tab](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Editor/DebugTools/AugmentDebugTab.cs) gives any upgrade to one player or to all of them during play.
+  - A [launcher](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/DebugUtils/PortableBootstrapTool.cs) starts any map directly, without going through the menus.
+  - [Match timings](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/Config/SO_GameFlowSettings.cs), [rewards](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/GameMode/SO_GameModeData.cs), [rulesets](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/Config/SO_MatchRuleset.cs) and ghost settings are data assets that designers edit in the Inspector.
+- **Game loop:** refactored the [main game mode](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/GameLoop/GameMode/GameModeBase.cs) into dedicated controllers for spawning, rounds, races and scoring. Each new map loads asynchronously behind the screen transitions.
+- **Playable lobby:** up to four players join, follow a [short tutorial](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/InGame/Player/PlayerLobbyTutorial.cs), [customize their character](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Lobby/Sandbox/Customization/LobbyCustomizationController.cs) at the same time and [shoot a target](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Lobby/Sandbox/LobbyStartReadyController.cs) to be ready. A [settings station](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Lobby/Sandbox/Settings/LobbySettingsPanel.cs) changes the target score, race time, health, dash strength, drop rates and ghosts.
+- **Character:** programmed the [states](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/StateMachine/StateMachine.cs), the [health](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Components/HealthCharacterComponent.cs) with the exact cause of each death, the return to the [last safe ground](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Components/SafeGroundCharacterComponent.cs) after a fall in water, the emotes and the hit feedback. The dash is by Antoine Vollet.
+- **Menus and interface:** programmed menus that [belong to the player who opened them](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Input/UI/PlayerUIInputService.cs), [gamepad navigation](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/Navigation/UINavigationPanel.cs) shared by every screen, the [animated scoreboard](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/InGame/OnRound/RoundEndUI.cs), the [pause menu](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/InGame/PauseUI.cs), the countdown and the end screen.
+- **Also worked on:** the [camera](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Camera/CameraController.cs) that frames every player, 18 [Steam achievements](https://github.com/Asemerald/Go-Kaboom/blob/develop/Mortier%20FU/Assets/00_Scripts/Runtime/GameSystems/AchievementSystem.cs), [car traffic](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/TEMP/LD_Elements/VehicleSpawn.cs), moving platforms, local multiplayer, game feel and optimisation.
+
+**Team:** game design by Archi Honorez, Stoian Jeames, Simon Sindt, Martin Thullier and Eliot Transon. Art by Nolwenn Barthelemy, Jeanne Constant, Lana Delattre, Suzie Guilabert-Dahan, Clem Lai, Hecate Leconte-Frias and Lou'ann Miniou. Music by Soul Sounds. Programming by Victor Baz, Alissa Delattre, Thomas Druesne, Antoine Vollet (lead until January 2026) and Enzo Dufour (lead from January 2026). 
 
 ### Partners in QUACK!
 
@@ -46,7 +59,8 @@ Unity (C#) | team of 6 | 2025 | [play on itch.io](https://dirtscientist.itch.io/
 
 - **AI:** programmed two state machines with NavMesh navigation, one for the cows (peaceful, afraid, farting) and one for the gas clouds they leave behind (following, fleeing, evil, caught).
 - **Tools and resources:** programmed the vacuum and the air horn, both powered by a shared battery that can be overcharged.
-- **Also worked on:** input, player controller, game loop, upgrades and UI.
+- **Editor tools:** added an Inspector button that puts the cows back on the NavMesh and a gizmo that shows the path and the state of each cow.
+- **Also worked on:** input for keyboard and gamepad, player controller, game loop, upgrades, menus and audio.
 
 ### Raven Song
 
@@ -56,18 +70,19 @@ Unity (C#) | team of 6 | 2025 | [play on itch.io](https://dirtscientist.itch.io/
 Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.io/raven-song) | [source code](https://github.com/Ickise/RavenSong)
 
 - **One-bullet weapon:** programmed the shooting and the collisions of a single bullet and most of the recall that brings it back to the player.
-- **Camera and input:** programmed a camera target that adapts to different state (walking, stopping, aiming) and worked on the input system.
-- **Interactive world:** programmed levers, doors, falling chandeliers and other props that react to the bullet.
+- **Camera and input:** programmed a camera target that adapts to different states (walking, stopping, aiming) and worked on the input system.
+- **Interactive world:** programmed levers, doors, falling chandeliers, breakable walls and one-way platforms. Designers wire the reactions to the bullet with events in the Inspector.
+- **Also worked on:** player controller, checkpoints, bestiary, level lighting and pause menu.
 - **Creative direction:** coordinated the team, the technical architecture and the project direction.
 
 ## OTHER PROJECTS
 
 - **[Online hide and seek](https://github.com/Ickise/HideAndSeekOnline):** Unity, Netcode for GameObjects and Relay. The server runs the timer, the roles and the spawns. Hiders copy the look of the props around them.
-- **[Obstacle race](https://github.com/Ickise/ObstacleRaceUE5):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a timed race with medals.
-- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI, which scores the three lanes before choosing where to send its units.
+- **[Obstacle race](https://github.com/Ickise/ObstacleRaceUE5):** Unreal Engine 5, C++ components exposed to Blueprints. Dash charges, progressive sprint, interactable obstacles and a race timer with medal times.
+- **[Geometry Clash](https://github.com/Ickise/GeometryClash):** Unity, team project. I programmed the opponent AI which scores the three lanes before choosing where to send its units and the assets that let designers create new opponents without touching the code.
 - **[Billiards](https://github.com/Ickise/Billiards2DCustomPhysics):** Unity. Collisions, restitution and friction computed without Unity's physics.
 - **[Slingshot game](https://github.com/Ickise/SlingshotPhysicsCpp):** C++ and SDL2. Slingshot with trajectory preview, destructible targets and score, built on a physics engine provided in class.
-- **[Chill Fishing](https://github.com/Ickise/FishingGame):** Unity, solo, made in four days. Steer the hook, bring the fish up, then slice them in the air.
+- **[Chill Fishing](https://github.com/Ickise/FishingGame):** Unity, solo, made in three days. Steer the hook, bring the fish up, then slice them in the air.
 - **[Accessibility options](https://github.com/Ickise/UnityAccessibilityOptions):** Unity. Subtitles, key rebinding, separate volumes and outlines, all in one settings menu.
 
 ## SKILLS
@@ -78,8 +93,8 @@ Unity (C#) | team of 10 | 2023-2024 | [play on itch.io](https://minakorii.itch.i
   <a href="https://unity.com/"><img src="https://skillicons.dev/icons?i=unity" height="48" alt="Unity"></a>
   <a href="https://www.unrealengine.com/"><img src="https://skillicons.dev/icons?i=unreal" height="48" alt="Unreal Engine"></a>
   <a href="https://www.jetbrains.com/rider/"><img src="https://skillicons.dev/icons?i=rider" height="48" alt="Rider"></a>
-  <a href="https://visualstudio.microsoft.com/"><img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio"></a>
   <a href="https://www.perforce.com/"><img src="PerforceIcon.png" height="48" alt="Perforce"></a>
+  <a href="https://visualstudio.microsoft.com/"><img src="https://skillicons.dev/icons?i=visualstudio" height="48" alt="Visual Studio"></a>
   <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"></a>
 </p>
 
