@@ -6,7 +6,11 @@
 
 ## ABOUT ME
 
-I work with Unity (C#) and Unreal Engine 5 (C++ / Blueprints). My favourite part of the job is creating fun, crazy features and turning game designers' intentions into solid systems that the whole team enjoys using.
+Some games shook me to the core. So much that I want to make my own, for those who come after. For me, video games can combine theater, cinema, music, architecture and many other arts in a story that the player gets to live. They're one of the best ways to pass on emotions, lessons and values.
+
+I dream of making epic games with choices you still think about weeks later. I also love games that bring people together, the kind where two friends end up crying with laughter on the same couch.
+
+As a gameplay programmer, I work on what you feel with the controller in your hands. I like starting from a game designer's idea, building something solid, then debugging and polishing until it feels right. I mainly use Unity (C#) and Unreal Engine 5 (C++ / Blueprints).
 
 ## PROJECTS
 
@@ -33,6 +37,7 @@ Chaotic couch party game for up to four players: upgrade your mortar, combine yo
 - **Character:** programmed the [states](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/StateMachine/StateMachine.cs), the [health](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Components/HealthCharacterComponent.cs) with the exact cause of each death, the return to the [last safe ground](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Components/SafeGroundCharacterComponent.cs) after a fall in water, the emotes and the hit feedback. The dash is by Antoine Vollet.
 - **Menus and interface:** programmed menus that [belong to the player who opened them](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Player/Input/UI/PlayerUIInputService.cs), [gamepad navigation](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/Navigation/UINavigationPanel.cs) shared by every screen, the [animated scoreboard](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/InGame/OnRound/RoundEndUI.cs), the [pause menu](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/UI/InGame/PauseUI.cs), the countdown and the end screen.
 - **Also worked on:** the [camera](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/Camera/CameraController.cs) that frames every player, 18 [Steam achievements](https://github.com/Asemerald/Go-Kaboom/blob/develop/Mortier%20FU/Assets/00_Scripts/Runtime/GameSystems/AchievementSystem.cs), [car traffic](https://github.com/Asemerald/Go-Kaboom/blob/main/Mortier%20FU/Assets/00_Scripts/Runtime/TEMP/LD_Elements/VehicleSpawn.cs), moving platforms, local multiplayer, game feel and optimisation.
+- **Announcement trailer (coming soon):** captured scripted gameplay scenes, created short clips and edited the whole video.
 
 **Team:** game design by Archi Honorez, Stoian Jeames, Simon Sindt, Martin Thullier and Eliot Transon. Art by Nolwenn Barthelemy, Jeanne Constant, Lana Delattre, Suzie Guilabert-Dahan, Clem Lai, Hecate Leconte-Frias and Lou'ann Miniou. Music by Soul Sounds. Programming by Victor Baz, Alissa Delattre, Thomas Druesne, Antoine Vollet (lead until March 2026) and Enzo Dufour (lead from March 2026). 
 
